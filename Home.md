@@ -12,3 +12,5 @@ It uses LZMA compression feature in python 3 core.
 # Release Notes
 
 * [Version 0.5](https://github.com/miurahr/py7zr/wiki/v0.5:Compression)
+
+* [Version 0.6](https://github.com/miurahr/py7zr/wiki/v0.6:Decryption-support)
